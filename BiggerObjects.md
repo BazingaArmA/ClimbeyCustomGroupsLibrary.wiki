@@ -1,1 +1,2 @@
-...
+![](https://github.com/BazingaArmA/ClimbeyCustomGroupsLibrary/blob/master/BiggerObjects/Baustelle1.png)
+[Baustelle Tower 1](https://github.com/BazingaArmA/ClimbeyCustomGroupsLibrary/blob/master/BiggerObjects/Baustelle1.zip)
