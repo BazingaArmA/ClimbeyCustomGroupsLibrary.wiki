@@ -1,2 +1,2 @@
 ![](https://github.com/BazingaArmA/ClimbeyCustomGroupsLibrary/blob/master/Climbing/MidAirClimb.png)
-[https://github.com/BazingaArmA/ClimbeyCustomGroupsLibrary/blob/master/Climbing/midairclimb1.zip](Midair Climb 1)
+[Midair Climb 1](https://github.com/BazingaArmA/ClimbeyCustomGroupsLibrary/blob/master/Climbing/midairclimb1.zip)
